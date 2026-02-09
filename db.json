@@ -1,0 +1,39 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "produto": "Clair Obscure Expedition 33",
+      "descricao": "Francois escargot",
+      "foto": "jogo1.PNG",
+      "preco": 40
+    },
+    {
+      "id": "2",
+      "produto": "Jogo 2",
+      "descricao": "Descrição do Jogo 2",
+      "foto": "jogo2.PNG",
+      "preco": 5000
+    },
+    {
+      "id": "3",
+      "produto": "Jogo 3",
+      "descricao": "Descrição do Jogo 3",
+      "foto": "jogo3.PNG",
+      "preco": 5000
+    },
+    {
+      "id": "4",
+      "produto": "Elden Ring",
+      "descricao": "RPG de ação da FromSoftware",
+      "foto": "Elden Ring.jpg",
+      "preco": 250
+    },
+    {
+      "id": "c625",
+      "produto": "Dark Souls II Scholar of the First Sin",
+      "descricao": "Peak Souls II.",
+      "foto": "Dark Souls II.jpg",
+      "preco": 100
+    }
+  ]
+}
